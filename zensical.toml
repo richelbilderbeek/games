@@ -4,6 +4,11 @@ site_url = "https://richelbilderbeek.github.io/games/"
 repo_url = "https://github.com/richelbilderbeek/games"
 edit_uri = "blob/main/docs/"
 
+# Count visitors per page with GoatCounter, see docs/javascripts/goatcounter.js
+extra_javascript = [
+  "javascripts/goatcounter.js",
+]
+
 nav = [
   { "Start" = "README.md"},
   #"my_games.md",
