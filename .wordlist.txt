@@ -212,5 +212,5 @@ webpage
 wordlist
 www
 yml
-Nsana
+Ardean
 platformer
