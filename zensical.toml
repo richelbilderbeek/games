@@ -15,7 +15,8 @@ nav = [
   #"my_obsolete_games.md",
   #"games_i_host.md",
   #"concepts_of_games.md",
-  { "Statuses" = "statuses.md"}
+  { "Statuses" = "statuses.md"},
+  { "About me" = "about_me.md" },
 ]
 
 [project.theme]

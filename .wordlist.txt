@@ -77,6 +77,7 @@ PublicToiletManager
 Pylos
 Pyplot
 Pythonic
+Qt
 Rackham
 Reversi
 ReversiVcl
@@ -91,6 +92,7 @@ Routledge
 RubiksClock
 Runtime
 SCoRe
+SFML
 SNIC
 Sahar
 Schlagerfest
