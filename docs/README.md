@@ -185,6 +185,13 @@ A game by Joost van den Bogaart.
 
 ![SpaceHarry](pics/GameSpaceHarry_1_0.png)
 
+### [Super Nsana Brothers](https://richelbilderbeek.github.io/super_nsana_brothers/)
+
+A platformer inspired by a famous platform game,
+made with Rust and the Bevy game engine.
+
+![Super Nsana Brothers](pics/super_nsana_brothers.png)
+
 ### [Tank Battalion](https://djog.github.io/tank_battalion/)
 
 A recreation of the arcade game Tank Battalion

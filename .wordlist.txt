@@ -212,3 +212,5 @@ webpage
 wordlist
 www
 yml
+Nsana
+platformer
