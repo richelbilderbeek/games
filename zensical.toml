@@ -7,6 +7,16 @@ edit_uri = "blob/main/docs/"
 # Count visitors per page with GoatCounter, see docs/javascripts/goatcounter.js
 extra_javascript = [
   "javascripts/goatcounter.js",
+  # Marks each page as part of this section, see docs/javascripts/section.js
+  "javascripts/section.js",
+]
+
+# The style of this website.
+# The combined website (https://richelbilderbeek.github.io/richelbilderbeek/)
+# copies these stylesheets, so each must only style pages
+# with <body data-section="games">
+extra_css = [
+  "stylesheets/games.css",
 ]
 
 nav = [

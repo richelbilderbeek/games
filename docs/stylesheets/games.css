@@ -1,0 +1,129 @@
+/*
+ * Retro gaming style for the 'games' section of the website.
+ *
+ * Subtle on purpose: body text keeps the normal font,
+ * only the headings, screenshots and background get a retro touch.
+ *
+ * Only used on pages under games/, which get <body data-section="games">
+ * from docs/javascripts/section.js
+ * (on the combined website: from its section_class.js)
+ */
+
+/* Self-hosted, so no visitor data goes to Google; license in docs/fonts */
+@font-face {
+  font-family: "Press Start 2P";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/press-start-2p-latin-400-normal.woff2") format("woff2");
+}
+
+body[data-section="games"] {
+  --retro-font: "Press Start 2P", ui-monospace, monospace;
+  --retro-frame: #2b2b2b;
+  --retro-shadow: rgba(0, 0, 0, 0.25);
+  --retro-scanline: rgba(0, 0, 0, 0.025);
+}
+
+[data-md-color-scheme="slate"] body[data-section="games"],
+body[data-section="games"][data-md-color-scheme="slate"] {
+  --retro-frame: #d0d0d0;
+  --retro-shadow: rgba(0, 0, 0, 0.6);
+  --retro-scanline: rgba(255, 255, 255, 0.02);
+}
+
+/* Faint CRT scanlines behind the content */
+body[data-section="games"] .md-main {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 2px,
+    var(--retro-scanline) 2px,
+    var(--retro-scanline) 4px
+  );
+}
+
+/* Pixel font for the headings */
+body[data-section="games"] .md-typeset h1,
+body[data-section="games"] .md-typeset h2,
+body[data-section="games"] .md-typeset h3 {
+  font-family: var(--retro-font);
+  font-weight: normal;
+  letter-spacing: 0;
+  line-height: 1.6;
+}
+
+body[data-section="games"] .md-typeset h1 {
+  font-size: 1.4rem;
+  color: var(--md-primary-fg-color);
+  text-shadow: 3px 3px 0 var(--retro-shadow);
+}
+
+/* Blinking cursor after the page title, like a text prompt */
+body[data-section="games"] .md-typeset h1::after {
+  content: "_";
+  margin-left: 0.2em;
+  animation: retro-blink 1s steps(1) infinite;
+}
+
+@keyframes retro-blink {
+  50% { opacity: 0; }
+}
+
+/* Section titles with a dotted, pixel-like line below */
+body[data-section="games"] .md-typeset h2 {
+  font-size: 0.95rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 4px dotted var(--md-default-fg-color--lighter);
+}
+
+/* Game titles, with a menu cursor that appears on hover */
+body[data-section="games"] .md-typeset h3 {
+  font-size: 0.75rem;
+  margin-top: 2rem;
+}
+
+body[data-section="games"] .md-typeset h3::before {
+  content: "▶";
+  display: inline-block;
+  width: 1.5em;
+  margin-left: -1.5em;
+  color: var(--md-primary-fg-color);
+  visibility: hidden;
+}
+
+body[data-section="games"] .md-typeset h3:hover::before {
+  visibility: visible;
+  animation: retro-blink 0.6s steps(1) infinite;
+}
+
+/* Screenshots in a chunky frame with a hard pixel shadow */
+body[data-section="games"] .md-typeset img:not(table img) {
+  border: 3px solid var(--retro-frame);
+  box-shadow: 5px 5px 0 var(--retro-shadow);
+  margin: 0 0.6rem 0.8rem 0;
+  transition: transform 0.1s steps(2), box-shadow 0.1s steps(2);
+}
+
+body[data-section="games"] .md-typeset a img:not(table img):hover,
+body[data-section="games"] .md-typeset img:not(table img):hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 7px 7px 0 var(--retro-shadow);
+}
+
+/* Table headers (e.g. on the statuses page) in the pixel font */
+body[data-section="games"] .md-typeset table:not([class]) th {
+  font-family: var(--retro-font);
+  font-size: 0.6rem;
+  font-weight: normal;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body[data-section="games"] .md-typeset h1::after,
+  body[data-section="games"] .md-typeset h3:hover::before {
+    animation: none;
+  }
+  body[data-section="games"] .md-typeset img:not(table img) {
+    transition: none;
+  }
+}
