@@ -1,6 +1,8 @@
 # Games
 
-This is Richèl Bilderbeek's collection of games.
+This is
+[Richèl Bilderbeek](https://richelbilderbeek.github.io/richelbilderbeek/)'s
+collection of games.
 
 All these games are free and open source software.
 
