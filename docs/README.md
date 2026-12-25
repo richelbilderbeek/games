@@ -185,12 +185,12 @@ A game by Joost van den Bogaart.
 
 ![SpaceHarry](pics/GameSpaceHarry_1_0.png)
 
-### [Super Ardean Brothers](https://richelbilderbeek.github.io/super_ardean_brothers/)
+### [Punl: a 2D Journey](https://richelbilderbeek.github.io/punl/)
 
 A platformer inspired by a famous platform game,
 made with Rust and the Bevy game engine.
 
-![Super Ardean Brothers](pics/super_ardean_brothers.png)
+![Punl: a 2D Journey](pics/super_ardean_brothers.png)
 
 ### [Tank Battalion](https://djog.github.io/tank_battalion/)
 
