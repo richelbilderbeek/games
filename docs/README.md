@@ -155,6 +155,13 @@ A game by Joost van den Bogaart.
 
 ![PublicToiletManager](pics/GamePublicToiletManager_5_0.png)
 
+### [Punl: a 2D Journey](https://richelbilderbeek.github.io/punl/)
+
+A platformer inspired by a famous platform game,
+made with Rust and the Bevy game engine.
+
+![Punl: a 2D Journey](pics/punl.png)
+
 ### [Pylos](https://richelbilderbeek.github.io/pylos)
 
 ![Pylos](pics/GamePylos_2_1.png)
@@ -184,13 +191,6 @@ A game by Joost van den Bogaart.
 ### [SpaceHarry](https://richelbilderbeek.github.io/SpaceHarry)
 
 ![SpaceHarry](pics/GameSpaceHarry_1_0.png)
-
-### [Punl: a 2D Journey](https://richelbilderbeek.github.io/punl/)
-
-A platformer inspired by a famous platform game,
-made with Rust and the Bevy game engine.
-
-![Punl: a 2D Journey](pics/super_ardean_brothers.png)
 
 ### [Tank Battalion](https://djog.github.io/tank_battalion/)
 
