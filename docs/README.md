@@ -18,10 +18,6 @@ Ordered alphabetically
 
 ![BeerWanter](pics/BeerWanter_7_4.png)
 
-### [BeerWanterVcl](https://richelbilderbeek.github.io/BeerWanterVcl/)
-
-![BeerWanter](pics/BeerWanterVcl_3_0.png)
-
 ### [BeerWanter 2](https://richelbilderbeek.github.io/beer_wanter_2/)
 
 ![BeerWanter 2](pics/GameBeerWanter2.png)
