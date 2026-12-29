@@ -77,12 +77,6 @@ A game I made together with Frode Lindeijer.
 
 -->
 
-### [Hunter Game](https://richelbilderbeek.github.io/hunter_game/)
-
-A game by Rolf F. Storms.
-
-![Hunter Game](pics/hunter_game.png)
-
 ### [K3-Op-Een-Rij](https://richelbilderbeek.github.io/k3_op_een_rij/)
 
 ![K3-Op-Een-Rij](pics/GameK3OpEenRij_4_0.png)
