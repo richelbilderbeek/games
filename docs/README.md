@@ -10,10 +10,6 @@ All these games are free and open source software.
 
 Ordered alphabetically
 
-### [Amino Acid Fighter](https://richelbilderbeek.github.io/AminoAcidFighter/)
-
-![Amino Acid Fighter](pics/GameAminoAcidFighter_0_9.png)
-
 ### [Beer Simulation Game](https://richelbilderbeek.github.io/beer_sim)
 
 ![Beer Simulation Game](pics/beer_sim.png)
@@ -233,69 +229,14 @@ Project with a Travis CI build badge are not yet converted.
 
 ### Processing
 
-## Incomplete and actively worked on
+## More games
 
-## Complete, but unmaintained games
-
-Most of these use the Windows-only VCL library. Most of these I made
-cross-platform using the Qt library.
-
-* [BeerWanter (VCL)](https://richelbilderbeek.github.io/BeerWanterVcl/)
-* [Boenken (VCL)](https://richelbilderbeek.github.io/BoenkenVcl/)
-* [Das Wahre Schlagerfest (VCL)](https://richelbilderbeek.github.io/DasWahreSchlagerfestVcl/)
-* [K3-Op-Een-Rij (VCL)](https://richelbilderbeek.github.io/K3OpEenRijVcl/)
-* [KnokFighter (VCL)](https://richelbilderbeek.github.io/knokfighter/)
-* [Maziak (VCL)](https://richelbilderbeek.github.io/MaziakVcl/)
-* [Met Z'n Drieen (VCL)](https://richelbilderbeek.github.io/MetZnDrieenVcl/) (Dutch)
-* [PokeVolley (VCL)](https://richelbilderbeek.github.io/PokeVolleyVcl/)
-* [Reversi Console (VCL)](https://richelbilderbeek.github.io/ReversiConsoleVcl/)
-* [Rubik's Clock (VCL)](https://richelbilderbeek.github.io/RubiksClockVcl/)
-* [SearchAndDestroyChess (VCL)](https://richelbilderbeek.github.io/SearchAndDestroyChessVcl/)
-* [SimPredator (VCL)](https://richelbilderbeek.github.io/SimPredator/)
-* [SpaceHarry (VCL)](https://richelbilderbeek.github.io/SpaceHarry/)
-* [The Tron Collection (VCL)](https://richelbilderbeek.github.io/TronCollectionVcl/)
-
-## Completed games by others that I ported
-
-The games I wish I had made, and had to port myself to enjoy them.
-
-## Games by others that I host the code of
-
-The games made by others I host the code of. No coding from me was
-involved in these games.
-
-* [Martian Cafe Tuinema Tycoon](https://richelbilderbeek.github.io/MartianCafeTuinemaTycoon/)
-* [Public Toilet Manager 5](https://richelbilderbeek.github.io/PublicToiletManager/)
-* [Wizard Battle](https://richelbilderbeek.github.io/WizardBattle/)
-
-## Games by others I cheated at
-
-The games made by others that I created a cheat or trainer for.
-
-* [Astro Menace](https://richelbilderbeek.github.io/astro_menace_cheat/)
-* [Breath Of Fire 2](https://richelbilderbeek.github.io/BreathOfFire2Trainer/)
-
-## Games by others
-
-The games I wish I had made...
-
-* [Meritous](https://richelbilderbeek.github.io/meritous/)
-
-## Incomplete and maintained
-
-* [Dissolved](https://richelbilderbeek.github.io/dissolved/)
-* [Eukaryote](https://richelbilderbeek.github.io/eukaryote/)
-* [EverythingToPiecesShooter](https://richelbilderbeek.github.io/EverythingToPiecesShooter/)
-* [XeNonZero](https://richelbilderbeek.github.io/xenonzero/)
-
-## Online radio's
-
-* [https://rainwave.cc](https://rainwave.cc)
-* [http://www.rpgamers.net/](http://www.rpgamers.net/)
-* [https://www.kohina.com/](https://www.kohina.com/)
-* [https://stream.msxall.com/public/msxall](https://stream.msxall.com/public/msxall)
-* [https://www.radio.net/s/retropcgame](https://www.radio.net/s/retropcgame)
-
-## Links to older games
-
-* [https://dosgamezone.com/](https://dosgamezone.com/)
+* [Incomplete and actively worked on](incomplete_and_actively_worked_on.md)
+* [Complete, but unmaintained games](complete_but_unmaintained_games.md)
+* [Completed games by others that I ported](completed_games_by_others_that_i_ported.md)
+* [Games by others that I host the code of](games_by_others_that_i_host_the_code_of.md)
+* [Games by others I cheated at](games_by_others_i_cheated_at.md)
+* [Games by others](games_by_others.md)
+* [Incomplete and maintained](incomplete_and_maintained.md)
+* [Online radio's](online_radios.md)
+* [Links to older games](links_to_older_games.md)
