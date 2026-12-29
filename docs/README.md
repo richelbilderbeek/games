@@ -52,7 +52,7 @@ Ordered alphabetically
 
 ### [Conquer Chess](https://richelbilderbeek.github.io/conquer_chess)
 
-![Conquer Chess](pics/conquer_chess_20220807_1.png)
+![Conquer Chess, version 0.29: a game of Chess960](pics/conquer_chess_v0_29.jpg)
 
 <!--
 
@@ -156,7 +156,7 @@ A game by Joost van den Bogaart.
 A platformer inspired by a famous platform game,
 made with Rust and the Bevy game engine.
 
-![Punl: a 2D Journey](pics/punl.png)
+![Punl: a 2D Journey, version 0.41](pics/punl_v0_41.png)
 
 ### [Pylos](https://richelbilderbeek.github.io/pylos)
 
