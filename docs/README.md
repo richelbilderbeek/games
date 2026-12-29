@@ -93,12 +93,6 @@ A game I made together with Joost van den Bogaart.
 
 ![Lonelier Pong](pics/GameLonelierPong_1_0.png)
 
-### [Martian Cafe Tuinema Tycoon](https://richelbilderbeek.github.io/MartianCafeTuinemaTycoon)
-
-A game by Joost van den Bogaart.
-
-![Martian Cafe Tuinema Tycoon](pics/GameMartianCafeTuinemaTycoon_1_0.png)
-
 ### [Maziak](https://richelbilderbeek.github.io/maziak/)
 
 ![Maziak](pics/GameMaziak_1_3.png)
@@ -194,12 +188,6 @@ by the DJOG Uno's 2020 team in Processing.
 
 ![TronCollection](pics/GameTronCollectionClassicTron_0_9.png)
 ![TronCollection](pics/GameTronCollectionSuperTron_0_9.png)
-
-### [WizardBattle](https://richelbilderbeek.github.io/WizardBattle/)
-
-A game by Joost van den Bogaart.
-
-![WizardBattle](pics/GameWizardBattle_1_0.png)
 
 ### [Zork](https://richelbilderbeek.github.io/Zork/)
 

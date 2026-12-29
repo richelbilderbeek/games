@@ -3,4 +3,6 @@
 The games I wish I had made...
 
 * [Hunter Game](https://richelbilderbeek.github.io/hunter_game/), by Rolf F. Storms
+* [Martian Cafe Tuinema Tycoon](https://richelbilderbeek.github.io/MartianCafeTuinemaTycoon/), by Joost van den Bogaart
 * [Meritous](https://richelbilderbeek.github.io/meritous/)
+* [Wizard Battle](https://richelbilderbeek.github.io/WizardBattle/), by Joost van den Bogaart
