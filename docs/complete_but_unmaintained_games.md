@@ -17,3 +17,30 @@ cross-platform using the Qt library.
 * [SimPredator (VCL)](https://richelbilderbeek.github.io/SimPredator/)
 * [SpaceHarry (VCL)](https://richelbilderbeek.github.io/SpaceHarry/)
 * [The Tron Collection (VCL)](https://richelbilderbeek.github.io/TronCollectionVcl/)
+
+## Gallery
+
+### BeerWanter (VCL)
+
+![BeerWanter, version 3](pics/GameBeerWanter3.png)
+
+### Met Z'n Drieen (VCL)
+
+![Met Z'n Drieen, version 1.3](pics/GameMetZnDrieen_1_3.png)
+
+### Reversi Console (VCL)
+
+![Reversi Console, version 1.0](pics/GameReversiConsole_1_0.png)
+
+### Rubik's Clock (VCL)
+
+![Rubik's Clock, version 1.0](pics/GameRubiksClock_1_0.png)
+
+### SearchAndDestroyChess (VCL)
+
+![SearchAndDestroyChess, version 1.0](pics/GameSearchAndDestroyChess_1_0.png)
+![SearchAndDestroyChess, console version 1.0](pics/GameSearchAndDestroyChessConsole_1_0.png)
+
+### SimPredator (VCL)
+
+![SimPredator, version 1.0](pics/GameSimPredator_1_0.png)

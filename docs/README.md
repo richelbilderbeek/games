@@ -16,6 +16,7 @@ Ordered alphabetically
 
 ### [BeerWanter](https://richelbilderbeek.github.io/beer_wanter/)
 
+![BeerWanter, version 5](pics/GameBeerWanter5.png)
 ![BeerWanter](pics/BeerWanter_7_4.png)
 
 ### [BeerWanter 2](https://richelbilderbeek.github.io/beer_wanter_2/)
@@ -29,6 +30,7 @@ Ordered alphabetically
 ### [Boenken](https://richelbilderbeek.github.io/Boenken/)
 
 ![Boenken](pics/GameBoenken_1_0.png)
+![Boenken, version 3.1](pics/GameBoenken_3_1.png)
 ![Boenken](pics/GameBoenken_4_1.png)
 
 ### [Carnaval Tic-Tac-Toe](https://richelbilderbeek.github.io/carnaval_tic_tac_toe/)
@@ -63,7 +65,9 @@ A game by `gnudles`, that I ported to Qt Creator.
 ### [Das Wahre Schlagerfest](https://richelbilderbeek.github.io/das_wahre_schlagerfest/)
 
 ![Das Wahre Schlagerfest](pics/GameDasWahreSchlagerfest_1_0.png)
+![Das Wahre Schlagerfest, version 2.0](pics/GameDasWahreSchlagerfest_2_0.png)
 ![Das Wahre Schlagerfest](pics/GameDasWahreSchlagerfest_2_2.png)
+![Das Wahre Schlagerfest, version 2.5](pics/GameDasWahreSchlagerfest_2_5.png)
 
 <!--
 
@@ -81,6 +85,7 @@ A game I made together with Frode Lindeijer.
 
 ![K3-Op-Een-Rij](pics/GameK3OpEenRij_4_0.png)
 ![K3-Op-Een-Rij](pics/GameK3OpEenRij_5_0.png)
+![K3-Op-Een-Rij, version 6.0](pics/GameK3OpEenRij_6_0.png)
 ![K3-Op-Een-Rij](pics/GameK3OpEenRij_7_0.png)
 
 ### [KnokFighter](https://richelbilderbeek.github.io/knokfighter/)
@@ -138,6 +143,7 @@ made with Rust and the Bevy game engine.
 
 ### [Pylos](https://richelbilderbeek.github.io/pylos)
 
+![Pylos, version 1.0](pics/GamePylos_1_0.png)
 ![Pylos](pics/GamePylos_2_1.png)
 
 ### [Reversi](https://richelbilderbeek.github.io/reversi)
@@ -151,6 +157,7 @@ made with Rust and the Bevy game engine.
 ### [RubiksClock](https://richelbilderbeek.github.io/RubiksClock)
 
 ![RubiksClock](pics/GameRubiksClock_2_1.png)
+![RubiksClock, version 2.2](pics/GameRubiksClockDesktop_2_2.png)
 ![RubiksClock](pics/GameRubiksClock_2_3.png)
 
 ### [SearchAndDestroyChess](https://richelbilderbeek.github.io/SearchAndDestroyChess)
@@ -175,8 +182,11 @@ by the DJOG Uno's 2020 team in Processing.
 
 ### [TicTacToe](https://richelbilderbeek.github.io/TicTacToe/)
 
+![TicTacToe, version 1.1](pics/GameTicTacToe_1_1.png)
+![TicTacToe, version 1.2, as a website](pics/GameTicTacToe_1_2.png)
 ![TicTacToe](pics/GameTicTacToe_1_4.png)
 ![TicTacToe](pics/GameTicTacToe_1_5.png)
+![TicTacToe, version 1.6](pics/GameTicTacToe_1_6.png)
 
 ### [TronCollection](https://richelbilderbeek.github.io/tron_collection/)
 
