@@ -237,6 +237,6 @@ Project with a Travis CI build badge are not yet converted.
 * [Games by others that I host the code of](games_by_others_that_i_host_the_code_of.md)
 * [Games by others I cheated at](games_by_others_i_cheated_at.md)
 * [Games by others](games_by_others.md)
-* [Incomplete and maintained](incomplete_and_maintained.md)
+* [Incomplete and unmaintained](incomplete_and_unmaintained.md)
 * [Online radio's](online_radios.md)
 * [Links to older games](links_to_older_games.md)

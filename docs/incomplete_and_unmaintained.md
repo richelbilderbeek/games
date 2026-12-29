@@ -1,4 +1,4 @@
-# Incomplete and maintained
+# Incomplete and unmaintained
 
 * [Amino Acid Fighter](https://richelbilderbeek.github.io/AminoAcidFighter/)
 * [Dissolved](https://richelbilderbeek.github.io/dissolved/)
