@@ -129,12 +129,6 @@ which was put on [Steam](https://store.steampowered.com/app/1080960/Nature_Zen/)
 
 ![ProtonTank](pics/GameProtonTank_1_0.png)
 
-### [PublicToiletManager](https://richelbilderbeek.github.io/PublicToiletManager)
-
-A game by Joost van den Bogaart.
-
-![PublicToiletManager](pics/GamePublicToiletManager_5_0.png)
-
 ### [Punl: a 2D Journey](https://richelbilderbeek.github.io/punl/)
 
 A platformer inspired by a famous platform game,
