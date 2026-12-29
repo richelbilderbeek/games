@@ -99,6 +99,7 @@ Schlagerfest
 SciLifeLab
 SearchAndDestroyChess
 SimPredator
+SimpleKeeper
 Slurm
 SpaceHarry
 TIOBE
