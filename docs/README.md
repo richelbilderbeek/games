@@ -186,13 +186,6 @@ made with Rust and the Bevy game engine.
 ![TronCollection](pics/GameTronCollectionClassicTron_0_9.png)
 ![TronCollection](pics/GameTronCollectionSuperTron_0_9.png)
 
-### [Zork](https://richelbilderbeek.github.io/Zork/)
-
-A game by Tim Anderson, Marc Blank, Dave Lebling and Bruce Daniels,
-that I ported to Qt Creator.
-
-![Zork](pics/GameZork.png)
-
 ## Complete and maintained games
 
 I am in the process of using GitHub Actions for Continuous Integration.
