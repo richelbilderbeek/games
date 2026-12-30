@@ -1,10 +1,14 @@
 # Incomplete and unmaintained
 
 * [Amino Acid Fighter](https://richelbilderbeek.github.io/AminoAcidFighter/)
+* [Basketball game](https://github.com/tresinformal/basketball)
 * [Dissolved](https://richelbilderbeek.github.io/dissolved/)
+* [Drakkar](https://github.com/tresinformal/drakkar)
 * [Eukaryote](https://richelbilderbeek.github.io/eukaryote/)
 * [EverythingToPiecesShooter](https://richelbilderbeek.github.io/EverythingToPiecesShooter/)
+* [Kiri](https://github.com/richelbilderbeek/kiri)
 * [SimpleKeeper](https://github.com/richelbilderbeek/SimpleKeeper)
+* [Snackman](https://github.com/informalr/snackman)
 * [XeNonZero](https://richelbilderbeek.github.io/xenonzero/)
 
 ## Gallery

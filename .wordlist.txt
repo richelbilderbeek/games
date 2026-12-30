@@ -215,3 +215,6 @@ www
 yml
 platformer
 Punl
+Snackman
+Kiri
+Drakkar
