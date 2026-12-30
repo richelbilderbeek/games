@@ -9,6 +9,8 @@ The games I wish I had made...
 * [Meritous](https://richelbilderbeek.github.io/meritous/)
 * [Public Toilet Manager](https://richelbilderbeek.github.io/PublicToiletManager/),
   by Joost van den Bogaart
+* [Tank Battalion](https://djog.github.io/tank_battalion/),
+  a recreation of the arcade game by the DJOG Uno's 2020 team
 * [Wizard Battle](https://richelbilderbeek.github.io/WizardBattle/),
   by Joost van den Bogaart
 

@@ -173,13 +173,6 @@ made with Rust and the Bevy game engine.
 
 ![SpaceHarry](pics/GameSpaceHarry_1_0.png)
 
-### [Tank Battalion](https://djog.github.io/tank_battalion/)
-
-A recreation of the arcade game Tank Battalion
-by the DJOG Uno's 2020 team in Processing.
-
-![Tank Battalion](pics/TankBattalion20201213.png)
-
 ### [TicTacToe](https://richelbilderbeek.github.io/TicTacToe/)
 
 ![TicTacToe, version 1.1](pics/GameTicTacToe_1_1.png)
