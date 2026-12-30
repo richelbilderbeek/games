@@ -28,6 +28,10 @@ cross-platform using the Qt library.
 
 ![Met Z'n Drieen, version 1.3](pics/GameMetZnDrieen_1_3.png)
 
+### PokeVolley (VCL)
+
+![PokeVolley, version 2.0](pics/GamePokeVolley_2_0.png)
+
 ### Reversi Console (VCL)
 
 ![Reversi Console, version 1.0](pics/GameReversiConsole_1_0.png)

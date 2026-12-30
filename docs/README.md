@@ -114,10 +114,6 @@ which was put on [Steam](https://store.steampowered.com/app/1080960/Nature_Zen/)
 
 ![Nature Zen](pics/NatureZen20190530.png)
 
-### [PokeVolley](https://richelbilderbeek.github.io/PokeVolleyVcl/)
-
-![PokeVolley](pics/GamePokeVolley_2_0.png)
-
 ### [Pong 3D](https://richelbilderbeek.github.io/pong_3d)
 
 ![Pong 3D](pics/pong_3d.png)
