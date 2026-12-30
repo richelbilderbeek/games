@@ -10,6 +10,10 @@ All these games are free and open source software.
 
 Ordered alphabetically
 
+### [Amino Acid Fighter](https://richelbilderbeek.github.io/AminoAcidFighter/)
+
+![Amino Acid Fighter, version 0.9](pics/GameAminoAcidFighter_0_9.png)
+
 ### [Beer Simulation Game](https://richelbilderbeek.github.io/beer_sim)
 
 ![Beer Simulation Game](pics/beer_sim.png)
