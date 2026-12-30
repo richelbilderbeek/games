@@ -11,6 +11,7 @@ cross-platform using the Qt library.
 * [Maziak (VCL)](https://richelbilderbeek.github.io/MaziakVcl/)
 * [Met Z'n Drieen (VCL)](https://richelbilderbeek.github.io/MetZnDrieenVcl/) (Dutch)
 * [PokeVolley (VCL)](https://richelbilderbeek.github.io/PokeVolleyVcl/)
+* [Reversi (VCL)](https://richelbilderbeek.github.io/ReversiVcl/)
 * [Reversi Console (VCL)](https://richelbilderbeek.github.io/ReversiConsoleVcl/)
 * [Rubik's Clock (VCL)](https://richelbilderbeek.github.io/RubiksClockVcl/)
 * [SearchAndDestroyChess (VCL)](https://richelbilderbeek.github.io/SearchAndDestroyChessVcl/)
@@ -31,6 +32,10 @@ cross-platform using the Qt library.
 ### PokeVolley (VCL)
 
 ![PokeVolley, version 2.0](pics/GamePokeVolley_2_0.png)
+
+### Reversi (VCL)
+
+![Reversi, version 1.0](pics/GameReversiVcl_1_0.png)
 
 ### Reversi Console (VCL)
 

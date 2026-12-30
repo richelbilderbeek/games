@@ -150,10 +150,6 @@ made with Rust and the Bevy game engine.
 
 ![Reversi](pics/GameReversi_0_1.png)
 
-### [ReversiVcl](https://richelbilderbeek.github.io/ReversiVcl/)
-
-![ReversiVcl](pics/GameReversiVcl_1_0.png)
-
 ### [RubiksClock](https://richelbilderbeek.github.io/RubiksClock)
 
 ![RubiksClock](pics/GameRubiksClock_2_1.png)
