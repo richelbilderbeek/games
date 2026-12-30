@@ -128,7 +128,7 @@ which was put on [Steam](https://store.steampowered.com/app/1080960/Nature_Zen/)
 
 ### [ProPokeVolley](https://richelbilderbeek.github.io/ProPokeVolley)
 
-![ProPokeVolley](pics/GameProPokeVolley_1_0.png)
+![ProPokeVolley](pics/GameProPokeVolley_2_0.png)
 
 ### [ProtonTank](https://richelbilderbeek.github.io/ProtonTank)
 
