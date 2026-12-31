@@ -35,6 +35,7 @@ nav = [
   #"games_i_host.md",
   #"concepts_of_games.md",
   { "Statuses" = "statuses.md"},
+  { "Requirements" = "requirements.md" },
   { "About me" = "about_me.md" },
 ]
 
