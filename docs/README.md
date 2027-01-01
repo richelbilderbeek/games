@@ -136,7 +136,6 @@ Together with Team Octane.
 
 ## More games
 
-* [Incomplete and actively worked on](incomplete_and_actively_worked_on.md)
 * [Complete, but unmaintained games](complete_but_unmaintained_games.md)
 * [Completed games by others that I ported](completed_games_by_others_that_i_ported.md)
 * [Games by others that I host the code of](games_by_others_that_i_host_the_code_of.md)
