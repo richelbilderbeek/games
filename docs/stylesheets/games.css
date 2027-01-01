@@ -103,6 +103,13 @@ body[data-section="games"] .md-typeset img:not(table img) {
   box-shadow: 5px 5px 0 var(--retro-shadow);
   margin: 0 0.6rem 0.8rem 0;
   transition: transform 0.1s steps(2), box-shadow 0.1s steps(2);
+  /* Not too big: all screenshots at most 240 pixels high, so they can be shown
+     side by side and the page stays easy to scroll through.
+     Small screenshots keep their own size */
+  max-height: 240px;
+  width: auto;
+  max-width: 100%;
+  vertical-align: top;
 }
 
 body[data-section="games"] .md-typeset a img:not(table img):hover,
