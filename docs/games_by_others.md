@@ -2,6 +2,8 @@
 
 The games I wish I had made...
 
+* [Corridor](https://github.com/gnudles/corridor),
+  by `gnudles`, which I ported to Qt Creator
 * [Hunter Game](https://richelbilderbeek.github.io/hunter_game/),
   by Rolf F. Storms
 * [Martian Cafe Tuinema Tycoon](https://richelbilderbeek.github.io/MartianCafeTuinemaTycoon/),
@@ -18,6 +20,10 @@ The games I wish I had made...
   which I ported to Qt Creator
 
 ## Gallery
+
+### Corridor
+
+![Corridor](pics/GameCorridor.png)
 
 ### Martian Cafe Tuinema Tycoon
 

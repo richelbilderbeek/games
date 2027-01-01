@@ -50,31 +50,9 @@ Ordered alphabetically
 
 ![Conquer Chess, version 0.29: a game of Chess960](pics/conquer_chess_v0_29.jpg)
 
-<!--
-
-### [Corridor](https://github.com/gnudles/corridor)
-
-A game by `gnudles`, that I ported to Qt Creator.
-
-![Corridor](pics/GameCorridor.png)
-
--->
-
 ### [Das Wahre Schlagerfest](https://richelbilderbeek.github.io/das_wahre_schlagerfest/)
 
 ![Das Wahre Schlagerfest, version 5.1](pics/das_wahre_schlagerfest_5_1.png)
-
-<!--
-
-### [Game of Life Fighter](https://gitlab.com/luckeyproductions/GameOfLifeFighter)
-
-A game I made together with Frode Lindeijer.
-
-![Game of Life Fighter](pics/GameOfLifeFighterQt20150913.png)
-![Game of Life Fighter](pics/GameOfLifeFighterSfml20150925.png)
-![Game of Life Fighter](pics/GameOfLifeFighterUrho3D20150925.png)
-
--->
 
 ### [K3-Op-Een-Rij](https://richelbilderbeek.github.io/k3_op_een_rij/)
 

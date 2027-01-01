@@ -6,6 +6,8 @@ cross-platform using the Qt library.
 * [BeerWanter (VCL)](https://richelbilderbeek.github.io/BeerWanterVcl/)
 * [Boenken (VCL)](https://richelbilderbeek.github.io/BoenkenVcl/)
 * [Das Wahre Schlagerfest (VCL)](https://richelbilderbeek.github.io/DasWahreSchlagerfestVcl/)
+* [Game of Life Fighter](https://gitlab.com/luckeyproductions/GameOfLifeFighter),
+  together with Frode Lindeijer
 * [K3-Op-Een-Rij (VCL)](https://richelbilderbeek.github.io/K3OpEenRijVcl/)
 * [KnokFighter (VCL)](https://richelbilderbeek.github.io/knokfighter/)
 * [Maziak (VCL)](https://richelbilderbeek.github.io/MaziakVcl/)
@@ -24,6 +26,12 @@ cross-platform using the Qt library.
 ### BeerWanter (VCL)
 
 ![BeerWanter, version 3](pics/GameBeerWanter3.png)
+
+### Game of Life Fighter
+
+![Game of Life Fighter, in Qt](pics/GameOfLifeFighterQt20150913.png)
+![Game of Life Fighter, in SFML](pics/GameOfLifeFighterSfml20150925.png)
+![Game of Life Fighter, in Urho3D](pics/GameOfLifeFighterUrho3D20150925.png)
 
 ### Met Z'n Drieen (VCL)
 
